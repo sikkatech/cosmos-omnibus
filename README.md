@@ -47,7 +47,7 @@ The omnibus images allow some specific variables and shortcuts to configure extr
 
 ### Chain configuration
 
-Chain config can be sourced from a `chain.json` file [as implemented by @sikkatech](https://github.com/sikkatech/tm-networks), or from a metadata repository such as [Akash's ovrclk/net](https://github.com/ovrclk/net).
+Chain config can be sourced from a `chain.json` file [as implemented by @osmosis-labs](https://github.com/osmosis-labs/chain-registry), or from a metadata repository such as [Akash's ovrclk/net](https://github.com/ovrclk/net).
 
 |Variable|Description|Default|Examples|
 |---|---|---|---|
